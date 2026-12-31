@@ -8,20 +8,23 @@ inflate `flutter_scene`'s git history or clone size. The `flutter_scene`
 README references them via
 `https://raw.githubusercontent.com/bdero/flutter_scene_media/main/<file>`.
 
-| File | Used for |
-| --- | --- |
-| `DashColorTransparent.svg` | Header logo |
-| `dashgameported2.webp` | Game demo |
-| `hexagons3.webp` | Procedural geometry demo |
-| `DamagedHelmet.webp` | glTF / PBR demo |
-| `car_example.webp` | Animated example app |
-| `cloning.webp` | Node cloning demo |
+## In use
 
-The `.webp` files are animated WebP, downscaled to 720px wide with the
-original frame rate preserved, lossy-encoded with `gif2webp`. The
-original full-resolution GIF exports (`dashgameported2.gif`, etc.) are
-kept in this repo as archival sources. The README points at the WebP
-versions because they serve with an `image/webp` content type
-(`raw.githubusercontent.com` serves multi-megabyte GIFs as
-`application/octet-stream`, which neither browsers with `nosniff` nor
-pub.dev's image proxy will render as an image).
+The README's clips are looping AVIFs in `readme/`, each with a WebP still of the same name for browsers without AVIF. They are cut from the Flutter Scene 0.25 film, 30 fps, with no visible seam where they loop.
+
+| Clip | Shows |
+| --- | --- |
+| `readme/hero.avif` | Four scenes from the film |
+| `readme/frame.avif` | One shot as geometry, normals, sunlight and the final frame |
+| `readme/window.avif` | Stained glass casting colored light |
+| `readme/flower.avif` | Light through a petal |
+| `readme/lamp.avif` | Global illumination from a lamp |
+| `readme/paint.avif` | Car paint, brushed metal and carbon fiber |
+| `readme/canvas.avif` | The 2D canvas in a 3D scene |
+| `readme/editor.avif` | The Flutter Scene Editor |
+
+Keep every clip under 10 MB, the most pub.dev's image proxy will fetch. `DashColorTransparent.svg` is the logo.
+
+## Older files
+
+Published versions of the package still point at the files in the root, so leave them in place. The `.gif` files are full-resolution sources. `raw.githubusercontent.com` serves large GIFs as `application/octet-stream`, which browsers and pub.dev will not show as images.
